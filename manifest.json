@@ -1,0 +1,32 @@
+{
+  "name": "Révisions BAC STMG — Lycée Louis Pasteur",
+  "short_name": "Révisions STMG",
+  "description": "Révisions du bac STMG : Management et SGN (1re), MSDGN (terminale) — Lycée Louis Pasteur, Strasbourg",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fdf8f0",
+  "theme_color": "#ea6800",
+  "lang": "fr",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
